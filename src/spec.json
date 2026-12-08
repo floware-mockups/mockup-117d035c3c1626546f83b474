@@ -1,0 +1,227 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Bacheca per organizzare le richieste di intervento, assegnare priorità e monitorare i lavori nei quartieri.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Richieste suddivise per stato, con priorità e quartiere in evidenza.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Alta priorità",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Segnalazione",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Potatura alberi lungo il viale",
+          "Lumo",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "Irrigazione aiuole centrali",
+          "Vela",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "Rimozione ramo caduto",
+          "Nubi",
+          "Alta",
+          "In assegnazione"
+        ],
+        [
+          "Ripristino siepe del parco",
+          "Lumo",
+          "Bassa",
+          "In assegnazione"
+        ],
+        [
+          "Controllo impianto di irrigazione",
+          "Vela",
+          "Media",
+          "In corso"
+        ],
+        [
+          "Sostituzione arbusti secchi",
+          "Nubi",
+          "Media",
+          "In corso"
+        ],
+        [
+          "Sfalcio area giochi",
+          "Lumo",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "Pulizia aiuola della piazza",
+          "Vela",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Segnalazione",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-programmati",
+      "title": "Interventi programmati",
+      "description": "Lavori pianificati e attività assegnate alle squadre di manutenzione.",
+      "metrics": [
+        {
+          "label": "Interventi programmati",
+          "value": "6"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "Completati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Potatura filare del viale",
+          "Lumo",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "Verifica irrigazione del giardino",
+          "Vela",
+          "Media",
+          "In assegnazione"
+        ],
+        [
+          "Messa in sicurezza di un ramo",
+          "Nubi",
+          "Alta",
+          "In corso"
+        ],
+        [
+          "Sistemazione siepe perimetrale",
+          "Lumo",
+          "Bassa",
+          "In corso"
+        ],
+        [
+          "Sfalcio prato comunale",
+          "Vela",
+          "Media",
+          "Completata"
+        ],
+        [
+          "Riordino aiuole del parco",
+          "Nubi",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi segnalate",
+      "description": "Elenco delle aree coinvolte nelle richieste e dei relativi interventi da seguire.",
+      "metrics": [
+        {
+          "label": "Aree monitorate",
+          "value": "6"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "Da valutare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Viale delle Fronde",
+          "Lumo",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "Giardino dei Sassi",
+          "Vela",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "Parco delle Ninfee",
+          "Nubi",
+          "Alta",
+          "In assegnazione"
+        ],
+        [
+          "Aiuole del Belvedere",
+          "Lumo",
+          "Bassa",
+          "In assegnazione"
+        ],
+        [
+          "Prato delle Lanterne",
+          "Vela",
+          "Media",
+          "In corso"
+        ],
+        [
+          "Boschetto dei Gelsi",
+          "Nubi",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
